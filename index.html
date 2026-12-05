@@ -47,6 +47,7 @@ li:nth-child(-n+3) .r{color:var(--red)}
 .pts{font-family:var(--disp);font-size:20px;font-variant-numeric:tabular-nums}
 .bar{height:4px;background:var(--line);border-radius:2px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
 .status{color:var(--mut);font-size:13px;margin:14px 0 0;min-height:1.2em}
+.how{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:10px;padding:12px 16px;margin:18px 0 0;line-height:1.45}.how b{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:18px;color:var(--red);margin-right:6px}
 .foot{color:var(--mut);font-size:12px;margin-top:26px;line-height:1.5}
 .demo{background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:13px;padding:6px 16px;letter-spacing:.04em}
 @media(max-width:720px){.cols{grid-template-columns:1fr}.stats{gap:8px}.stat b{font-size:28px}.cta{margin-left:0}}
@@ -60,6 +61,7 @@ li:nth-child(-n+3) .r{color:var(--red)}
 <a class="cta" id="cta" href="#" target="_blank" rel="noopener">Check in</a>
 </div></header>
 <main class="wrap">
+<p class="how"><b>How points work</b>1 point per player per day. Check in once for each day you work out, and only one check-in per day counts.</p>
 <p class="status" id="status" role="status" aria-live="polite">Loading the board&hellip;</p>
 <div class="stats"><div class="stat"><b id="sP">0</b><span>Players</span></div><div class="stat"><b id="sD">0</b><span>Workout days</span></div><div class="stat"><b id="sT">0</b><span>Teams</span></div></div>
 <h2>Top Players</h2><div class="podium" id="pod"></div>
@@ -67,7 +69,7 @@ li:nth-child(-n+3) .r{color:var(--red)}
 <section><h2>All Players</h2><div class="tabs"><input id="q" type="search" placeholder="Find a nickname" aria-label="Find a nickname"><select id="tf" aria-label="Filter by team"><option value="">All teams</option></select></div><div class="card"><ol id="pl"></ol></div></section>
 <section><h2>Team Standings</h2><div class="tabs"><select id="mode" aria-label="Team ranking"><option value="avg">Avg days per player</option><option value="tot">Total days</option></select></div><div class="card"><ol id="tm"></ol></div></section>
 </div>
-<p class="foot">One point per player per day. Team rank uses average days per player so smaller teams compete fairly. Only nicknames, teams and points are shown. The board updates a few minutes after each check-in.</p>
+<p class="foot">Team rank uses average days per player so smaller teams compete fairly. Only nicknames, teams and points are shown. The board updates a few minutes after each check-in.</p>
 </main>
 <script>
 /* ===== SETTINGS: fill these two in, then upload ===== */
